@@ -1,11 +1,22 @@
-BOUCHERIE GESTION — VERSION 0.28.1
+BOUCHERIE GESTION — VERSION V0.29
 
-Contenu du paquet :
-- index.html : application mise à jour avec monogramme SS et logo intégré.
-- manifest.webmanifest : configuration d’installation PWA.
-- sw.js : service worker et cache versionné.
-- icon-192.png, icon-512.png, apple-touch-icon.png : icônes.
-- logo-boucherie.png : logo original.
+CONTENU DU DOSSIER
+- index.html : application principale.
+- manifest.webmanifest : paramètres d’installation PWA.
+- sw.js : cache hors connexion après le premier chargement sur un hébergement HTTPS.
+- logo-bovin.png : logo affiché dans l’application.
+- icon-192.png, icon-512.png, apple-touch-icon.png : icônes d’installation.
 
-Installation / mise à jour GitHub Pages : décompresser le ZIP puis téléverser tous les fichiers à la racine du dépôt en conservant leurs noms.
-Important : sauvegarder les données de l’application sur chaque téléphone avant toute mise à jour. Ne pas effacer les données du navigateur.
+INSTALLATION SUR GITHUB PAGES
+1. Faites d’abord une sauvegarde des données sur chacun des téléphones depuis l’application.
+2. Décompressez cette archive.
+3. Déposez TOUS les fichiers ci-dessus à la racine du dépôt GitHub, en remplaçant les anciens fichiers de mêmes noms.
+4. Validez (Commit changes), puis attendez la fin du déploiement GitHub Pages.
+5. Ouvrez le site sur chaque téléphone et actualisez-le.
+
+IMPORTANT
+- Cette version ajoute une page « Données et téléphones » dans le menu Plus.
+- Les échanges entre Abatteur et Revendeur restent manuels via les codes à copier/coller et WhatsApp/SMS.
+- La synchronisation automatique entre téléphones n’est pas activée.
+- Ne désinstallez pas l’application et n’effacez pas les données du navigateur avant d’avoir vérifié vos sauvegardes.
+- Pour utiliser la PWA hors connexion, ouvrez-la une première fois avec Internet et laissez le chargement se terminer.
